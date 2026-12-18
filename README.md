@@ -1,10 +1,9 @@
 # Guillermo Lupiáñez
 
-**Senior Backend Engineer** building high-throughput Python systems,
-event-driven architectures and cloud platforms on AWS.
+**Forward Deployed Engineer at The Agile Monkeys** since November 2026.
 
-I work on backend systems where throughput, reliability, tenant isolation and
-operational cost matter.
+My engineering background includes web products, distributed systems with Python,
+Kafka and AWS, and applied AI.
 
 ## Selected production experience
 
@@ -20,7 +19,7 @@ operational cost matter.
   tenant-scoped GraphQL tools, human approval for writes and RAG over 100+
   Confluence pages.
 
-## Independent product
+## Independent projects
 
 ### [Grano](https://holagrano.com/) — specialty-coffee comparison platform
 
@@ -28,8 +27,19 @@ Created and launched a live product that compares specialty coffees by their
 real delivered cost, normalizing product and shipping data across destinations
 and bag sizes.
 
-Current public snapshot: **38 roasters**, **626 coffees** and **2,189 outbound
-shop clicks in 30 days**.
+[Current catalogue and outbound traffic figures](https://holagrano.com/para-tostadores)
+
+### [Easy Russian Lab](https://apps.apple.com/app/id6780432083) — iPhone app
+
+Russian lessons with audio and spaced repetition, available on the App Store.
+
+### [ChessFolio](https://chess.guilledev.es/) — chess opening trainer
+
+A web trainer with Stockfish-verified opening lines and spaced repetition.
+
+### [Ask My CV](https://github.com/guillelpnz/mcp-rag-portfolio) — technical demo
+
+Python and FastAPI demo that answers questions about my résumé over HTTP and MCP.
 
 ## Engineering focus
 
@@ -44,5 +54,4 @@ shop clicks in 30 days**.
 [LinkedIn](https://www.linkedin.com/in/guille-lupianez) ·
 [guillermo.lupianez.tapia@gmail.com](mailto:guillermo.lupianez.tapia@gmail.com)
 
-Based in Spain with EU work authorization. Open to remote roles and EU
-relocation.
+Based in Spain.
