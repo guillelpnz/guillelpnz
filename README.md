@@ -50,7 +50,7 @@ Python and FastAPI demo that answers questions about my résumé over HTTP and M
 
 ## Contact
 
-[guilledev.es](https://guilledev.es) ·
+[lupidev.com](https://lupidev.com) ·
 [LinkedIn](https://www.linkedin.com/in/guille-lupianez) ·
 [guillermo.lupianez.tapia@gmail.com](mailto:guillermo.lupianez.tapia@gmail.com)
 
