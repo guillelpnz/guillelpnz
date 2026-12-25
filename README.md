@@ -2,8 +2,12 @@
 
 **Forward Deployed Engineer at The Agile Monkeys** since November 2026.
 
-My engineering background includes web products, distributed systems with Python,
-Kafka and AWS, and applied AI.
+I have spent 5+ years as a software engineer, building and running systems in
+production with Python, Kafka and AWS, plus web products and applied AI.
+
+In my current role I build internal products and client solutions, from ambiguous
+requirements to code in production, infrastructure included. I work directly with
+clients to pin down what they need, and help improve team productivity.
 
 ## Selected production experience
 
@@ -21,25 +25,42 @@ Kafka and AWS, and applied AI.
 
 ## Independent projects
 
-### [Grano](https://holagrano.com/) — specialty-coffee comparison platform
+Products I design, code and run on my own, outside my job.
 
-Created and launched a live product that compares specialty coffees by their
-real delivered cost, normalizing product and shipping data across destinations
-and bag sizes.
+### [GambitDrill](https://gambitdrill.com/) — chess opening trainer
 
-[Current catalogue and outbound traffic figures](https://holagrano.com/para-tostadores)
+More than 2,000 Stockfish-verified lines, with FSRS spaced repetition to bring
+back the moves you have trouble remembering.
 
-### [Easy Russian Lab](https://apps.apple.com/app/id6780432083) — iPhone app
+### [Easy Russian Lab](https://easyrussian.lupidev.com/) — Russian course
 
-Russian lessons with audio and spaced repetition, available on the App Store.
+Short lessons with audio and spaced repetition, on the web and on the
+[App Store](https://apps.apple.com/app/id6780432083).
 
-### [ChessFolio](https://chess.guilledev.es/) — chess opening trainer
+### [Creator Publisher Studio](https://studio.guilledev.es/) — video scheduler
 
-A web trainer with Stockfish-verified opening lines and spaced repetition.
+Schedules a vertical video for Instagram Reels, YouTube Shorts and TikTok from
+one calendar. Includes an MCP server so an AI agent can prepare posts, with
+optional human approval before they go out.
 
-### [Ask My CV](https://github.com/guillelpnz/mcp-rag-portfolio) — technical demo
+### [Grano](https://holagrano.com/) — specialty-coffee comparison
 
-Python and FastAPI demo that answers questions about my résumé over HTTP and MCP.
+Compares coffees by their cost per kilo including delivery, normalizing roaster
+catalogues and shipping rates across destinations and bag sizes.
+[Read the case study](https://lupidev.com/caso-grano).
+
+### Mochi Duo — app for long-distance couples (in development)
+
+Daily duel, real-time games, chat and a shared calendar. SwiftUI iPhone app with
+a Cloudflare Workers backend, currently on TestFlight.
+
+## Code and demos
+
+- [Backendia](https://github.com/guillelpnz/backendia) — a medieval RPG for
+  practising backend and system design interviews, in plain HTML, CSS and
+  JavaScript. [Play it](https://guillelpnz.github.io/backendia/).
+- [Ask My CV](https://github.com/guillelpnz/mcp-rag-portfolio) — a Python and
+  FastAPI RAG demo that answers questions about my résumé over HTTP and MCP.
 
 ## Engineering focus
 
